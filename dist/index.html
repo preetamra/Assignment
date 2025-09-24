@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Movement Simulation</title>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/styles.8986bff4.css">
+  <script src="/styles.8986bff4.js"></script></head>
+  <body>
+    <!-- The map container will be rendered here -->
+    <div id="map"></div>
+
+    <!-- UI Controls for Play/Pause -->
+    <div class="ui-container controls">
+      <h3>Controls</h3>
+      <button id="playBtn">Play</button>
+      <button id="pauseBtn" disabled="">Pause</button>
+    </div>
+
+    <!-- Metadata Display -->
+    <div class="ui-container metadata">
+      <h3>Vehicle Info</h3>
+      <p><strong>Coordinates:</strong> <span id="coords">N/A</span></p>
+      <p><strong>Speed:</strong> <span id="speed">0 km/h</span></p>
+      <p><strong>Timestamp:</strong> <span id="timestamp">N/A</span></p>
+    </div>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Custom JS -->
+    <script src="/naukri-automation-nodejs.e31bb0bc.js"></script>
+  </body>
+</html>
